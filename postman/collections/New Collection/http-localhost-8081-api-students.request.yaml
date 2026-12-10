@@ -1,0 +1,27 @@
+$kind: http-request
+name: http://localhost:8081/api/students
+description: ""
+url: http://localhost:8081/api/students
+method: POST
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \  \"firstName\": \"Feriel\",\r
+
+    \  \"lastName\": \"Yahia\",\r
+
+    \  \"email\": \"feriel.yahia@example.com\",\r
+
+    \  \"phone\": \"99729042\",\r
+
+    \  \"dateOfBirth\": \"2003-09-26\",\r
+
+    \  \"registrationNumber\": \"UNI2026001\",\r
+
+    \  \"status\": \"ACTIVE\"\r
+
+    }\r\n"
+order: 1000
